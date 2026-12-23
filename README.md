@@ -1,6 +1,8 @@
 # PilatesApp
 
-Sistema de gestión para estudios de pilates con backend Django REST + Frontend Next.js.
+Sistema de gestión para estudios de pilates: API en Django REST Framework para clases, sedes, pagos, progresos y roles de usuario.
+
+> El frontend en Next.js se desarrolla aparte y todavía no está publicado en este repositorio.
 
 ## Stack
 

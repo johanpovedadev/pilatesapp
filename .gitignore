@@ -6,3 +6,6 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+# Base local de desarrollo: trae usuarios y claves cifradas, nunca se sube (23 dic 2026)
+*.sqlite3
